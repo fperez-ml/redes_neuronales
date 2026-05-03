@@ -1,0 +1,25 @@
+# General libraries
+PyQt6
+rich
+ptpython # REPL
+
+## Basic Machine Learning libraries
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+
+## Installing Machine Learning
+torch
+tensorflow
+
+
+## Kaggle
+kagglehub
+
+
+## Installing kernels for python notebooks
+ipykernel
+
+
